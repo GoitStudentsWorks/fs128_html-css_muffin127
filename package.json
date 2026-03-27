@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/devcore8/",
+    "build": "vite build --base=/fs128_html-css_muffin127/",
     "preview": "vite preview"
   },
   "devDependencies": {
